@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Minseo &amp; Friends Studio의 Google Drive 저장 검증 개인정보 처리방침">
+  <title>개인정보 처리방침 | Minseo &amp; Friends Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap"><a class="brand" href="./">Minseo &amp; Friends Studio</a><nav aria-label="사이트 메뉴"><a href="./">홈페이지</a></nav></div></header>
+  <main class="wrap section prose policy">
+    <header><p class="label">Google Drive 저장 검증</p><h1>개인정보 처리방침</h1><p>시행일 <time datetime="2026-12-17">2026년 12월 17일</time></p></header>
+    <p>이 방침은 Minseo &amp; Friends Studio의 Google Drive 저장 검증 기능이 Google 사용자 데이터를 어떻게 접근하고 사용하는지 설명합니다. 운영 및 개인정보 문의는 <a href="mailto:youngrich3529@gmail.com">youngrich3529@gmail.com</a>으로 보내주세요.</p>
+    <h2>접근하는 정보와 목적</h2>
+    <p>스튜디오는 운영자의 동의를 받아 <code>drive.readonly</code> 권한을 사용합니다. 이 권한 자체는 Drive 읽기 권한입니다. 검증 기능은 연결된 계정과 설정된 저장 폴더 및 그 하위에서 검증 대상으로 지정된 파일을 확인하도록 제한합니다.</p>
+    <dl>
+      <dt>Google 계정 이메일 및 OAuth 인증 정보</dt><dd>연결한 계정이 스튜디오에 설정된 계정인지 확인하고, 동의한 범위 안에서 인증을 유지하는 데 사용합니다.</dd>
+      <dt>Drive 파일·폴더 정보</dt><dd>이름, 식별자, 상위 폴더, 형식, 크기, 버전, 수정 시각, 소유자와 공유 권한 정보를 확인합니다. 지정 위치에 올바른 파일이 저장됐는지 판정하는 데 사용합니다.</dd>
+      <dt>검증 대상 파일의 내용</dt><dd>Drive 파일을 읽으면서 SHA-256 해시와 바이트 수를 계산하고, 생성 원본과 일치하는지 검사합니다.</dd>
+    </dl>
+    <h2>저장, 보유 및 삭제</h2>
+    <p>OAuth 인증 정보는 스튜디오 서버에서 접근을 제한해 보관합니다. 원격 파일은 해시 계산을 위해 읽으며, 이 검증을 위한 별도 사본을 저장하는 대신 파일 식별자 및 링크, 해시, 크기, 검증 시각과 상태를 운영 기록으로 남깁니다.</p>
+    <p>인증 정보는 연결 유지 및 갱신에 필요한 동안, 검증 기록은 저장 증빙과 장애 대응에 필요한 동안 보관합니다. 삭제 요청을 받으면 계정과 대상 기록을 확인한 뒤 처리하며, 보관을 계속해야 하는 기록이 있다면 사유를 안내합니다. 생성 원본과 Drive 저장본은 연결 권한과 별도로 관리됩니다.</p>
+    <h2>외부 서비스와 공유</h2>
+    <p>생성 파일의 Drive 저장은 운영자 환경의 Google Drive 데스크톱 동기화로 이루어집니다. 읽기 전용 검증 기능은 Google Drive API를 사용해 원격 파일을 확인합니다.</p>
+    <p>운영자가 Notion 기록 연동을 사용한 경우, 검증된 파일의 링크를 지정된 Notion 기록에 반영할 수 있습니다. 이 연동으로 Drive 파일의 공개 범위가 바뀌지는 않습니다. 검증에 사용한 Google 사용자 데이터는 판매, 맞춤 광고 또는 범용 AI 모델 학습에 사용하지 않습니다.</p>
+    <p>Google API에서 받은 정보의 사용 및 전송은 Limited Use 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>를 따릅니다.</p>
+    <h2>권한 해제 및 문의</h2>
+    <p><a href="https://myaccount.google.com/connections">Google 계정 연결 관리</a>에서 접근 권한을 해제하면 이후의 Drive 검증 접근이 중단됩니다. 권한 해제로 Drive에 이미 저장된 파일이 삭제되지는 않습니다. 개인정보 열람·정정·삭제, 처리 정지 또는 연결 해제 관련 문의는 <a href="mailto:youngrich3529@gmail.com">스튜디오 운영자</a>에게 요청할 수 있습니다.</p>
+    <h2>공개 안내 페이지</h2>
+    <p>이 안내 페이지에는 스튜디오의 로그인 폼, 업로드 폼 또는 광고·방문 분석 코드가 없습니다. 페이지는 GitHub Pages로 제공되며, 호스팅 플랫폼의 개인정보 처리는 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보 처리방침</a>에서 확인할 수 있습니다.</p>
+  </main>
+  <footer><div class="wrap"><span>Minseo &amp; Friends Studio</span><nav aria-label="하단 메뉴"><a href="./">홈페이지</a><a href="./#terms">이용 안내</a></nav></div></footer>
+</body>
+</html>
