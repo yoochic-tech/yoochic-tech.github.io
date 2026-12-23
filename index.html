@@ -4,32 +4,56 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="rDRBF8XYDjEZtnxSbSo7zEhZrV6pngVU6-lpDmEbUW4">
-  <meta name="description" content="Minseo &amp; Friends Studio의 Google Drive 저장 및 파일 검증 기능 안내">
-  <title>Minseo &amp; Friends Studio | Drive 저장 검증</title>
+  <meta name="description" content="민서 스튜디오는 패션 판매자가 한 착장의 여러 AI 룩북 컷을 만들고 검수할 수 있도록 개발 중인 제품입니다. 실제 생성 기록과 작업 흐름을 확인하세요.">
+  <title>민서 스튜디오 | 패션 판매자를 위한 AI 룩북 제작</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
 </head>
-<body>
-  <header class="top"><div class="wrap"><a class="brand" href="./">Minseo &amp; Friends Studio</a><nav aria-label="사이트 메뉴"><a href="privacy.html">개인정보 처리방침</a></nav></div></header>
+<body class="product">
+  <header class="top"><div class="wrap">
+    <a class="brand" href="./" lang="en">Minseo &amp; Friends Studio</a>
+    <nav aria-label="사이트 메뉴"><a href="#example">제작 사례</a><a href="#workflow">저장 검증</a><a href="privacy.html">개인정보 처리방침</a></nav>
+  </div></header>
   <main>
-    <section class="hero"><div class="wrap">
-      <p class="label">스튜디오 저장 기능 안내</p>
-      <h1>Google Drive<br>저장 검증</h1>
-      <p class="intro">스튜디오에서 생성해 저장한 파일이 운영자가 지정한 비공개 Google Drive 폴더에 정상적으로 올라갔는지 확인합니다.</p>
-      <a class="button" href="privacy.html">개인정보 처리방침 보기</a>
+    <section class="lead"><div class="wrap lead-grid">
+      <div>
+        <p class="label">민서 스튜디오 · AI 패션 룩북</p>
+        <h1>한 착장으로 만드는<br>여러 컷의 룩북</h1>
+        <p class="intro">같은 옷을 다른 포즈와 구도로 보여주고 싶은 패션 판매자를 위한 제작 도구입니다. 가상 모델과 착장 기준을 정해 여러 이미지를 생성하고, 운영자가 컷마다 옷의 디테일을 비교해 게시할 이미지를 고릅니다.</p>
+        <a class="button" href="#example">실제 제작 기록 보기</a>
+      </div>
+      <aside class="record" aria-labelledby="record-title">
+        <p class="record-date"><time datetime="2026-12-22">2026년 12월 22일</time> · 내부 제작 기록</p>
+        <h2 id="record-title">룩북 한 세트</h2>
+        <p class="sheet-count">3<span>컷 완료</span></p>
+        <dl><div><dt>이미지 설정</dt><dd>2K</dd></div><div><dt>생성 엔진</dt><dd>Google Vertex AI</dd></div></dl>
+      </aside>
     </div></section>
-    <section class="wrap section" aria-labelledby="workflow"><h2 id="workflow">저장과 검증</h2>
+    <section class="wrap section" id="example" aria-labelledby="example-title">
+      <h2 id="example-title">룩북을 만드는 과정</h2>
       <div class="cards">
-        <article><h3>파일 저장</h3><p>운영 환경에 설치된 Google Drive 데스크톱 클라이언트를 통해 저장 대상 폴더로 파일이 동기화됩니다.</p></article>
-        <article><h3>원격 파일 확인</h3><p>읽기 전용 Google Drive API로 지정 폴더와 저장된 파일을 찾고, 원격 파일의 크기와 SHA-256 해시를 원본과 비교합니다.</p></article>
-        <article><h3>완료 상태 표시</h3><p>원격 검증이 끝난 뒤 스튜디오에 완료 상태가 표시됩니다. 파일 동기화와 검증은 생성이 끝난 뒤에 진행될 수 있습니다.</p></article>
+        <article><h3>모델과 착장 지정</h3><p>가상 모델의 얼굴·체형 기준을 불러오고 옷의 색상, 소재, 형태를 정합니다. 한 세트에는 같은 착장 설명을 사용합니다.</p></article>
+        <article><h3>여러 구도로 생성</h3><p>같은 설정에서 포즈와 장면을 바꿉니다. 내부 운영에서 2K 이미지 3컷, 5컷, 10컷 세트를 각각 생성한 기록이 있습니다.</p></article>
+        <article><h3>컷별 검수와 선택</h3><p>운영자가 얼굴, 의상 디테일, 구도를 비교하고 게시에 사용할 컷을 선택합니다. 생성 완료 후에도 색상과 형태는 원본 상품과 대조합니다.</p></article>
+      </div>
+    </section>
+    <section class="pilot"><div class="wrap pilot-inner">
+      <div><h2>패션 판매자 도입 문의</h2><p>현재 비공개 스튜디오에서 제작 흐름을 운영하며 외부 판매를 준비하고 있습니다. 제작하려는 상품 종류와 필요한 컷 수를 알려주세요.</p></div>
+      <a class="button" href="mailto:youngrich3529@gmail.com?subject=Minseo%20Studio%20Pilot">도입 문의 메일 보내기</a>
+    </div></section>
+    <section class="wrap section" aria-labelledby="workflow"><h2 id="workflow">Google Drive 저장과 검증</h2>
+      <div class="cards">
+        <article><h3>파일 저장</h3><p>운영 환경의 Google Drive 데스크톱 클라이언트가 저장 대상 폴더를 동기화합니다.</p></article>
+        <article><h3>원격 파일 확인</h3><p>스튜디오는 읽기 전용 Google Drive API로 지정 폴더에서 파일을 찾고, 크기와 SHA-256 해시를 원본과 비교합니다.</p></article>
+        <article><h3>완료 상태 표시</h3><p>원격 검증이 끝나면 완료 상태를 표시합니다. 생성과 동기화·검증은 서로 다른 시점에 끝날 수 있습니다.</p></article>
       </div>
     </section>
     <section class="wrap section prose" id="terms" aria-labelledby="use"><h2 id="use">이용 안내</h2>
-      <p>이 기능은 별도로 운영되는 비공개 스튜디오의 권한 있는 사용자를 위한 것입니다. 이 공개 안내 페이지에는 로그인, 파일 업로드 또는 스튜디오 이미지 열람 기능이 없습니다.</p>
-      <p>Drive 연결은 연결할 Google 계정의 동의가 필요합니다. <a href="https://myaccount.google.com/connections">Google 계정의 연결 관리</a>에서 스튜디오 접근 권한을 해제할 수 있습니다. 저장된 파일은 Google Drive에서 관리할 수 있습니다.</p>
+      <p>스튜디오 로그인, 파일 업로드, 비공개 이미지 열람은 별도 운영 환경에서 권한을 받은 사용자에게 제공됩니다.</p>
+      <p>Drive 연결에는 해당 Google 계정 사용자의 동의가 필요합니다. <a href="https://myaccount.google.com/connections">Google 계정의 연결 관리</a>에서 접근 권한을 해제할 수 있습니다. 저장된 파일은 Google Drive에서 관리할 수 있습니다.</p>
       <p>연결과 개인정보 관련 문의는 <a href="mailto:youngrich3529@gmail.com">스튜디오 지원 이메일</a>로 보내주세요.</p>
     </section>
   </main>
-  <footer><div class="wrap"><span>Minseo &amp; Friends Studio</span><nav aria-label="하단 메뉴"><a href="#terms">이용 안내</a><a href="privacy.html">개인정보 처리방침</a></nav></div></footer>
+  <footer><div class="wrap"><span lang="en">Minseo &amp; Friends Studio</span><nav aria-label="하단 메뉴"><a href="#terms">이용 안내</a><a href="privacy.html">개인정보 처리방침</a></nav></div></footer>
 </body>
 </html>
